@@ -2,6 +2,7 @@
 
 A curated collection of reference repositories for development, configuration, and infrastructure learning. This repository uses git submodules to track and organize various open-source projects and personal forks in one convenient location.
 
+
 ## Purpose
 
 - **Centralized References**: Keep all reference repositories in one place for easy access
@@ -9,17 +10,32 @@ A curated collection of reference repositories for development, configuration, a
 - **Quick Access**: Jump between projects without managing separate clone locations
 - **Custom Documentation**: Personal notes and documentation for each repository
 
+
+## Usage
+
+- **Cloning fresh:**
+    ```bash
+    git clone --recursive https://github.com/nikhilmaddirala/reference-repos.git
+    ```
+- Updating submodules
+    ```bash
+    # Update all references
+    scripts/update-refs.sh
+    ```
+- Updating documentation
+    - Update documentation for existing submodules
+- Adding new submodules
+    - Start by creating a doc with at least the url field filled in
+    - Then add the submodule and populate the doc
+
+
 ## Directory Structure
 
 ```
 reference-repos/
-├── docs/                               # Custom documentation for each reference repo
-├── scripts/                            # Helper scripts (update-refs.sh)
+├── docs/                               # Custom documentation for each reference repo (markdown with YAML frontmatter)
+├── scripts/                            # Helper scripts (update-refs.sh, template.md)
 ├── repos/                              # All reference repositories (git submodules)
-│   ├── anthropics-claude-code/
-│   ├── linkarzu-dotfiles-latest/
-│   ├── nikhilmaddirala-skarabox/
-│   └── ...                             # (17 submodules total - see catalog)
 ├── .gitignore
 ├── .gitmodules
 └── README.md
@@ -27,7 +43,20 @@ reference-repos/
 
 **Naming Convention**: Submodules follow the pattern `author-project` (e.g., `linkarzu-dotfiles-latest`, `mitchellh-nixos-config`) to clearly identify the source and avoid naming conflicts.
 
-## Repository Catalog
+
+## Documentation Format
+
+Each documentation file in `docs/` is a Markdown file with YAML frontmatter containing the repository metadata:
+
+- `repository`: Repository name
+- `category`: Category (e.g., AI/Dev Tools, NixOS)
+- `description`: Brief description
+- `url`: GitHub URL
+- `added`: Date added (YYYY-MM format)
+
+Use `scripts/template.md` as a starting point for new documentation files.
+
+## Repository Catalog (Delete this section after completing documentation)
 
 | Repository | Category | Description | URL | Added |
 |------------|----------|-------------|-----|-------|
@@ -49,49 +78,4 @@ reference-repos/
 | **nix-community-nixos-anywhere** | NixOS | Install NixOS anywhere via SSH | [nix-community/nixos-anywhere](https://github.com/nix-community/nixos-anywhere) | 2024-10 |
 | **nix-community-nixos-anywhere-examples** | NixOS | Examples for nixos-anywhere | [nix-community/nixos-anywhere-examples](https://github.com/nix-community/nixos-anywhere-examples) | 2024-10 |
 
-## Usage
 
-### Getting Started
-
-**Setting up submodules:**
-```bash
-# Start clean - remove any existing repos and submodule config
-rm -rf repos/
-rm -f .gitmodules
-git rm --cached repos/* 2>/dev/null || true
-mkdir repos
-
-# Add each repo as a submodule (examples shown - see catalog for all URLs)
-git submodule add https://github.com/anthropics/claude-code.git repos/anthropics-claude-code
-git submodule add https://github.com/anthropics/skills.git repos/anthropics-skills
-git submodule add https://github.com/linkarzu/dotfiles-latest.git repos/linkarzu-dotfiles-latest
-# ... repeat for all 17 repos from catalog above
-
-# Commit
-git add . && git commit -m "Add reference repositories as submodules"
-```
-
-**Cloning fresh:**
-```bash
-git clone --recursive https://github.com/nikhilmaddirala/reference-repos.git
-```
-
-### Daily Operations
-
-```bash
-# Update all references
-scripts/update-refs.sh
-
-# Add new reference
-git submodule add <url> repos/<author-project-name>
-
-# Remove reference
-git submodule deinit repos/<repo-name> && git rm repos/<repo-name>
-
-# Add personal notes
-touch docs/<repo-name>.md
-```
-
----
-
-*Maintained actively. Submodules tracked at specific commits. Last update: **October 2024***

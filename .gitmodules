@@ -1,27 +1,48 @@
-[submodule "disler-claude-code-hooks-mastery"]
-	path = disler-claude-code-hooks-mastery
+[submodule "repos/repos/anthropics-claude-code"]
+	path = repos/anthropics-claude-code
+	url = https://github.com/anthropics/claude-code.git
+[submodule "repos/repos/anthropics-skills"]
+	path = repos/anthropics-skills
+	url = https://github.com/anthropics/skills.git
+[submodule "repos/repos/dusk-obsidian-vault"]
+	path = repos/dusk-obsidian-vault
+	url = https://github.com/DuskWasHere/dusk-obsidian-vault.git
+[submodule "repos/repos/HyprSpace"]
+	path = repos/HyprSpace
+	url = https://github.com/BarutSRB/HyprSpace.git
+[submodule "repos/repos/ibizaman-selfhostblocks"]
+	path = repos/ibizaman-selfhostblocks
+	url = https://github.com/ibizaman/selfhostblocks.git
+[submodule "repos/repos/nikhilmaddirala-selfhostblocks-test"]
+	path = repos/nikhilmaddirala-selfhostblocks-test
+	url = https://github.com/nikhilmaddirala/selfhostblocks-test.git
+[submodule "repos/repos/nikhilmaddirala-skarabox"]
+	path = repos/nikhilmaddirala-skarabox
+	url = https://github.com/nikhilmaddirala/skarabox.git
+[submodule "repos/disler-claude-code-hooks-mastery"]
+	path = repos/disler-claude-code-hooks-mastery
 	url = https://github.com/disler/claude-code-hooks-mastery.git
-[submodule "dustinlyons-nixos-config"]
-	path = dustinlyons-nixos-config
-	url = https://github.com/dustinlyons/nixos-config.git
-[submodule "LazyVim-starter"]
-	path = LazyVim-starter
+[submodule "repos/LazyVim-starter"]
+	path = repos/LazyVim-starter
 	url = https://github.com/LazyVim/starter
-[submodule "linkarzu-dotfiles-latest"]
-	path = linkarzu-dotfiles-latest
-	url = https://github.com/linkarzu/dotfiles-latest.git
-[submodule "m3tam3re-nixos-config"]
-	path = m3tam3re-nixos-config
-	url = https://code.m3ta.dev/m3tam3re/nixos-config.git
-[submodule "Misterio77-nix-starter-configs"]
-	path = Misterio77-nix-starter-configs
+[submodule "repos/Misterio77-nix-starter-configs"]
+	path = repos/Misterio77-nix-starter-configs
 	url = https://github.com/Misterio77/nix-starter-configs.git
-[submodule "mitchellh-nixos-config"]
-	path = mitchellh-nixos-config
+[submodule "repos/dustinlyons-nixos-config"]
+	path = repos/dustinlyons-nixos-config
+	url = https://github.com/dustinlyons/nixos-config.git
+[submodule "repos/mitchellh-nixos-config"]
+	path = repos/mitchellh-nixos-config
 	url = https://github.com/mitchellh/nixos-config.git
-[submodule "nix-community-nixos-anywhere"]
-	path = nix-community-nixos-anywhere
-	url = https://github.com/nix-community/nixos-anywhere.git
-[submodule "nix-community-nixos-anywhere-examples"]
-	path = nix-community-nixos-anywhere-examples
+[submodule "repos/linkarzu-dotfiles-latest"]
+	path = repos/linkarzu-dotfiles-latest
+	url = https://github.com/linkarzu/dotfiles-latest.git
+[submodule "repos/nix-community-nixos-anywhere-examples"]
+	path = repos/nix-community-nixos-anywhere-examples
 	url = https://github.com/nix-community/nixos-anywhere-examples.git
+[submodule "repos/nix-community-nixos-anywhere"]
+	path = repos/nix-community-nixos-anywhere
+	url = https://github.com/nix-community/nixos-anywhere.git
+[submodule "repos/m3tam3re-nixos-config"]
+	path = repos/m3tam3re-nixos-config
+	url = https://code.m3ta.dev/m3tam3re/nixos-config.git
